@@ -1,0 +1,21 @@
+{
+  "rep_quality": {
+    "total_score": 75.9,
+    "depth": 85.7,
+    "symmetry": 39.6,
+    "stability": 84.5,
+    "tempo": 33.2,
+    "risk": 0.32
+  },
+  "flags": {
+    "depth_enough": true,
+    "symmetry_good": false,
+    "stable": true,
+    "tempo_ok": false,
+    "high_risk": false
+  },
+  "meta": {
+    "source": "pose_gru_regressor",
+    "confidence": 0.9
+  }
+}

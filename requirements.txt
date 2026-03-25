@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+dashscope
+chromadb
+pydantic
+pydantic-settings
+python-dotenv
+redis
+requests
+sentence-transformers
+mediapipe
+torch
